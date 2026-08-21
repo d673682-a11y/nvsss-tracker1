@@ -1,0 +1,10 @@
+{
+  "name": "NVSSS Tracker",
+  "short_name": "NVSSS",
+  "description": "School Attendance Management System with QR & Barcode Scanning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "icons": []
+}
